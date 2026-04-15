@@ -2,10 +2,12 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import { EffectComposer, Bloom } from '@react-three/postprocessing';
 import { HeartParticles } from './components/HeartParticles';
+import { CornerSprite } from './components/CornerSprite';
 
 function App() {
   return (
     <div className="w-screen h-screen bg-black">
+      <CornerSprite />
       <Canvas camera={{ position: [0, 0, 5], fov: 45 }}>
         <color attach="background" args={['#050505']} />
         
