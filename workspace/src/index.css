@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+.dark {
+  --bg: #0b0d12;
+  --fg: #e9edf7;
+  --muted: rgba(233, 237, 247, 0.62);
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel-2: rgba(255, 255, 255, 0.1);
+  --line: rgba(255, 255, 255, 0.12);
+  --accent: #d1fa1e;
+  --accent-2: #b8ff2c;
+  --danger: #ff3b30;
+  --danger-2: #ff5a52;
+}
+
+.light {
+  --bg: #f6f7fb;
+  --fg: #0c1020;
+  --muted: rgba(12, 16, 32, 0.58);
+  --panel: rgba(12, 16, 32, 0.04);
+  --panel-2: rgba(12, 16, 32, 0.06);
+  --line: rgba(12, 16, 32, 0.12);
+  --accent: #1a2cff;
+  --accent-2: #2a4bff;
+  --danger: #e03131;
+  --danger-2: #f03e3e;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(1200px 800px at 20% 10%, rgba(209, 250, 30, 0.12), transparent 60%),
+    radial-gradient(900px 600px at 80% 30%, rgba(110, 231, 255, 0.12), transparent 65%),
+    radial-gradient(1200px 900px at 50% 110%, rgba(255, 122, 89, 0.1), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.015), rgba(255, 255, 255, 0.015) 1px, transparent 1px, transparent 6px);
+  mix-blend-mode: normal;
+  opacity: 1;
+}
